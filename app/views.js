@@ -77,7 +77,7 @@
       '<div class="grid kpis">' +
       '<div class="card kpi"><div class="label">Income</div><div class="value">' + HL.money(t.income) + '</div><div class="note">2 salaries, refund, garage sale</div></div>' +
       '<div class="card kpi"><div class="label">Spent</div><div class="value">' + HL.money(t.spent) + '</div><div class="note">' + st.txns.length + ' transactions</div></div>' +
-      '<div class="card kpi good"><div class="label">Remaining</div><div class="value">' + HL.money(t.remaining) + '</div><div class="note">to save or carry over</div></div>' +
+      '<div class="card kpi good"><div class="label">Remaining</div><div class="value">' + HL.money(t.remaining) + '</div><div class="note">of November income not yet spent</div></div>' +
       '<div class="card kpi good"><div class="label">Savings rate</div><div class="value">' + HL.pct(rate) + '</div><div class="note">vs 21.4% in October</div></div>' +
       '</div>' +
       '<div class="grid two"><div class="card"><h3>Where the money went</h3>' + C.donut(rows) + '</div>' +
